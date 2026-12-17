@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of flagrow/subscribed.** Not for installation: use [Packagist](https://packagist.org/packages/flagrow/subscribed) or the [upstream repository](https://github.com/FriendsOfFlarum/subscribed).
 
-**0** versions archived · Latest: [`2.0.0`](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0.0`
+**25** versions archived · Latest: [`2.0.0`](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `0.1.0-beta.1` | 2017-08-02 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.1.0-beta.1) |
+| `0.1.0` | 2019-07-31 | `^0.1.0-beta.9` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.1.0) |
+| `0.1.1` | 2019-09-22 | `^0.1.0-beta.9` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.1.1) |
+| `0.2.0` | 2019-10-31 | `^0.1.0-beta.9` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.2.0) |
+| `0.2.1` | 2019-11-02 | `^0.1.0-beta.9` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.2.1) |
+| `0.2.2` | 2019-11-02 | `^0.1.0-beta.9` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.2.2) |
+| `0.2.3` | 2019-11-02 | `^0.1.0-beta.9` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.2.3) |
+| `0.2.4` | 2020-12-10 | `^0.1.0-beta.13` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.2.4) |
+| `0.3.0` | 2020-11-09 | `^0.1.0-beta.14` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.3.0) |
+| `0.3.1` | 2020-12-10 | `^0.1.0-beta.14` | [Browse](https://github.com/flarchive/friendsofflarum-subscribed/tree/archive/v0.3.1) |
+
+[View all 25 versions](https://github.com/flarchive/friendsofflarum-subscribed/tags)
 
 Catalog entry: [packages/friendsofflarum-subscribed.json](https://github.com/flarchive/archive-index/blob/main/packages/friendsofflarum-subscribed.json)
 
